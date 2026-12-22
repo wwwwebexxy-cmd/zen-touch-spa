@@ -1,6 +1,6 @@
 .section {
-  background: #10251c;
-  color: #f5f1e0;
+  background: #15110b;
+  color: #f6f0e3;
   padding-block: clamp(70px, 8vw, 128px);
 }
 
@@ -24,7 +24,7 @@
   align-items: center;
   gap: 14px;
   margin: 0 0 30px;
-  color: #bdc5aa;
+  color: #dec275;
   font-family: var(--font-mono);
   font-size: 0.625rem;
   line-height: 1.8;
@@ -35,7 +35,7 @@
   width: 32px;
   height: 1px;
   flex: 0 0 auto;
-  background: #b9a777;
+  background: #d0a53c;
 }
 
 .heading {
@@ -49,24 +49,24 @@
 
 .heading em {
   display: block;
-  color: #b7c4a8;
+  color: #dec275;
   font-weight: 400;
 }
 
 .intro {
   max-width: 38ch;
   margin: 27px 0 38px;
-  color: #c1cbbf;
+  color: #d7cdb9;
   font-size: 0.875rem;
   line-height: 1.9;
 }
 
 .experiences {
-  border-top: 1px solid #b7c4a838;
+  border-top: 1px solid #dec27538;
 }
 
 .experience {
-  border-bottom: 1px solid #b7c4a838;
+  border-bottom: 1px solid #dec27538;
 }
 
 .summary {
@@ -90,7 +90,7 @@
 }
 
 .number {
-  color: #b7c4a8;
+  color: #dec275;
   font-family: var(--font-mono);
   font-size: 0.625rem;
   letter-spacing: 0.1em;
@@ -110,9 +110,9 @@
   place-items: center;
   width: 28px;
   height: 28px;
-  border: 1px solid #b7c4a840;
+  border: 1px solid #dec27540;
   border-radius: 50%;
-  color: #b7c4a8;
+  color: #dec275;
   transition: background 220ms ease, transform 350ms ease;
 }
 
@@ -124,29 +124,29 @@
 
 .experience[open] .toggle {
   transform: rotate(180deg);
-  background: #b7c4a814;
+  background: #dec27514;
 }
 
 .experience[open] .summary {
-  color: #d8c58c;
+  color: #e1ba55;
 }
 
 .summary:focus-visible {
-  outline: 2px solid #d8c58c;
+  outline: 2px solid #e1ba55;
   outline-offset: 5px;
 }
 
 .description {
   max-width: 42ch;
   margin: -1px 42px 25px 0;
-  color: #c1cbbf;
+  color: #d7cdb9;
   font-size: 0.8125rem;
   line-height: 1.85;
 }
 
 .footnote {
   margin: 27px 0 0;
-  color: #a6b49f;
+  color: #bfa86e;
   font-family: var(--font-mono);
   font-size: 0.5625rem;
   line-height: 1.8;
@@ -162,7 +162,7 @@
   aspect-ratio: 4 / 5;
   isolation: isolate;
   clip-path: inset(0);
-  background: #172f25;
+  background: #20180c;
 }
 
 .imageFrame::after {
@@ -170,7 +170,7 @@
   inset: 65% 0 0;
   z-index: 1;
   content: "";
-  background: linear-gradient(transparent, #081810a6);
+  background: linear-gradient(transparent, #0a0806a6);
   pointer-events: none;
 }
 
@@ -197,14 +197,14 @@
   align-items: center;
   gap: 14px;
   padding-block: 21px;
-  border-bottom: 1px solid #b7c4a838;
-  color: #d8ddce;
+  border-bottom: 1px solid #dec27538;
+  color: #e7dcc2;
   font-size: 0.75rem;
   line-height: 1.6;
 }
 
 .captionNumber {
-  color: #b7c4a8;
+  color: #dec275;
   font-family: var(--font-mono);
   font-size: 0.625rem;
   flex: 0 0 auto;
@@ -215,17 +215,17 @@
   height: 25px;
   margin-left: auto;
   flex: 0 0 auto;
-  stroke: #b9a777;
+  stroke: #d0a53c;
   stroke-width: 0.8;
 }
 
 @media (hover: hover) {
   .summary:hover {
-    color: #d8c58c;
+    color: #e1ba55;
   }
 
   .summary:hover .toggle {
-    background: #b7c4a814;
+    background: #dec27514;
   }
 
   .visual:hover .image {

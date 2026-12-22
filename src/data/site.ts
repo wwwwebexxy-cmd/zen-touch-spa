@@ -1,17 +1,19 @@
 import { NavLink } from "@/types";
 
 export const site = {
-  name: "SEASON7",
-  legalName: "Season7 Natural Resort Munnar (Amrutha Resort)",
-  shortName: "Season7 Natural Resort",
-  tagline: "A quiet stay among Munnar's green hills",
+  name: "ZEN TOUCH SPA",
+  legalName: "Zen Touch Spa",
+  shortName: "Zen Touch Spa",
+  tagline: "Relax · Refresh · Rejuvenate",
   description:
-    "Season7 Natural Resort Munnar is a premium nature retreat with comfortable rooms, warm hospitality, local dining and restorative experiences in Kerala's highlands.",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://season7-the-nature-resort.www-webexxy.chatgpt.site",
-  address: "Eatty City Road, Chithirapuram, PO, Anachal, Munnar, Kerala 685565, India",
-  mapsLink:
-    "https://share.google/q5DIH6NS6ARocP5l5",
-  mapsEmbed: "https://maps.google.com/maps?q=Season7+The+Nature+Resort+Chithirapuram+Munnar&z=15&output=embed",
+    "Zen Touch Spa in Ajman offers Thai, Arabic, deep tissue, Moroccan bath, lotion and relaxation treatments in a calm setting for men's wellness.",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://zen-touch-spa.com",
+  address: "Ajman, United Arab Emirates",
+  phone: "+971 50 683 9711",
+  phoneLink: "+971506839711",
+  email: "Zentouch5@gmail.com",
+  mapsLink: "https://www.google.com/maps/place/25%C2%B023'19.8%22N+55%C2%B031'22.5%22E/@25.3888264,55.5203362,17z/data=!3m1!4b1!4m4!3m3!8m2!3d25.3888264!4d55.5229111?hl=en&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+  mapsEmbed: "https://maps.google.com/maps?q=25.3888264,55.5229111&z=16&output=embed",
 };
 
 export const navLinks: NavLink[] = [

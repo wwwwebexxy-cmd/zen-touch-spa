@@ -19,7 +19,7 @@ export default function Loader() {
       className={`${styles.loader} ${loading ? styles.visible : styles.hidden}`}
     >
       <div className={styles.title}>{site.name}</div>
-      <div className={styles.llc}>THE NATURE RESORT</div>
+      <div className={styles.llc}>MEN&apos;S SPA · AJMAN</div>
       
       {/* Animated Loading Bar */}
       <div className={styles.barContainer}>

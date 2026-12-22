@@ -5,21 +5,21 @@ export default function About() {
   return (
     <section id="about" className={styles.about} aria-labelledby="about-title">
       <div className={styles.wrap}>
-        <div className={styles.chapterHeader}><Chapter>The Season7 way</Chapter><span className={styles.place}>Chithirapuram · Munnar · Kerala</span></div>
+        <div className={styles.chapterHeader}><Chapter>The Zen Touch way</Chapter><span className={styles.place}>Ajman · United Arab Emirates</span></div>
         <div className={styles.aboutGrid}>
           <figure className={styles.aboutFigure}>
-            <Photo src="intro" alt="A quiet balcony opening onto misty green hills and tea gardens" className={styles.aboutPhoto} sizes="(max-width: 760px) 90vw, 48vw" />
-            <figcaption><span>A different kind of everyday.</span><span>Season7, Munnar</span></figcaption>
+            <Photo src="intro" alt="A guest enjoying a calming head and temple massage in a softly lit spa room" className={styles.aboutPhoto} sizes="(max-width: 760px) 90vw, 48vw" />
+            <figcaption><span>A little time just for you.</span><span>Zen Touch Spa · Ajman</span></figcaption>
           </figure>
           <div className={styles.aboutCopy}>
-            <h2 id="about-title" className={styles.display}>A resort where nature meets <em>comfort.</em></h2>
-            <p className={styles.lead}>A little closer to the hills.<br />A little closer to yourself.</p>
-            <p>Set in the green landscape of Chithirapuram, Season7 The Nature Resort brings mountain and valley views into the everyday. Private balconies, comfortable accommodation and personal service make it easy to settle in.</p>
-            <div className={styles.natureNote}><Botanical /><p>Rooted in nature.<br /><span>Thoughtful hospitality. Sustainable living.</span></p></div>
-            <TextLink href="#accommodation">Find your quiet corner</TextLink>
+            <h2 id="about-title" className={styles.display}>Make space for <em>wellbeing.</em></h2>
+            <p className={styles.lead}>A calmer pace.<br />A moment to reset.</p>
+            <p>Welcome to Zen Touch Spa, a men&apos;s spa in Ajman for massage and wellness treatments. Choose from Thai, Arabic, deep tissue, Moroccan bath, lotion and relaxation services.</p>
+            <div className={styles.natureNote}><Botanical /><p>Relax. Refresh. Rejuvenate.<br /><span>Thoughtful treatments in a calm setting.</span></p></div>
+            <TextLink href="#services">Explore our treatments</TextLink>
           </div>
         </div>
-        <div className={styles.aboutFoot}><span>Nature is the setting.</span><span>Comfort is in the details.</span><span>The time is yours.</span></div>
+        <div className={styles.aboutFoot}><span>Take a breath.</span><span>Find your rhythm.</span><span>Leave feeling refreshed.</span></div>
       </div>
     </section>
   );

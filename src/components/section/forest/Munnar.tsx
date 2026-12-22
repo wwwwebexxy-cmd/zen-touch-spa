@@ -2,17 +2,17 @@ import Image from "next/image";
 import { Arrow, Chapter } from "./ForestPrimitives";
 import styles from "./Forest.module.css";
 
-const places = ["Wonder Valley Adventure Park", "Power House Waterfalls", "Chokramudi Peak"];
+const places = ["Thai & Arabic Massage", "Deep Tissue Massage", "Moroccan Bath"];
 
 export default function Munnar() {
   return (
     <section id="munnar" className={styles.munnar} aria-labelledby="munnar-title">
-      <Image src="/images/forest/munnar.webp" alt="Lush tea gardens, a waterfall and mist-covered hills in the Munnar landscape" fill sizes="100vw" className={styles.landscape} />
+      <Image src="/images/zentouch/spa-landscape.webp" alt="A private men's massage suite prepared for a treatment" fill sizes="100vw" className={styles.landscape} />
       <div className={styles.cinematicShade} />
       <div className={`${styles.wrap} ${styles.munnarContent}`}>
-        <Chapter>Beyond the resort</Chapter>
-        <div className={styles.munnarHeading}><span className={styles.eyebrow}>Kerala&apos;s green highlands</span><h2 id="munnar-title">Munnar.<br /><em>Let it move you.</em></h2><p>Follow your curiosity into the landscape.<br />There is a little wonder in every direction.</p></div>
-        <div className={styles.places}>{places.map((place) => <a key={place} href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place} Munnar Kerala`)}`} target="_blank" rel="noopener noreferrer"><span>{place}</span><Arrow diagonal /></a>)}</div>
+        <Chapter>Your time to reset</Chapter>
+        <div className={styles.munnarHeading}><span className={styles.eyebrow}>A men&apos;s spa in Ajman</span><h2 id="munnar-title">Step into<br /><em>a softer pace.</em></h2><p>Settle in for a moment of calm.<br />Choose a treatment and take your time.</p></div>
+        <div className={styles.places}>{places.map((place) => <a key={place} href="#services"><span>{place}</span><Arrow diagonal /></a>)}</div>
       </div>
     </section>
   );

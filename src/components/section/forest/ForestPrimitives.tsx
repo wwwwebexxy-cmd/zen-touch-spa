@@ -15,7 +15,16 @@ export function TextLink({ href, children, external = false }: { href: string; c
 }
 
 export function Photo({ src, alt, className = "", sizes = "(max-width: 760px) 100vw, 60vw" }: { src: string; alt: string; className?: string; sizes?: string }) {
-  return <div className={`${styles.photo} ${className}`}><Image src={`/images/forest/${src}.webp`} alt={alt} fill sizes={sizes} /></div>;
+  const photos: Record<string, string> = {
+    intro: "about-relax",
+    cottage: "treatment-room",
+    balcony: "reflexology",
+    dining: "arabic-massage",
+    table: "bath-detail",
+    pool: "wellness-thai",
+    spa: "wellness-hammam",
+  };
+  return <div className={`${styles.photo} ${className}`}><Image src={`/images/zentouch/${photos[src] ?? "about-relax"}.webp`} alt={alt} fill sizes={sizes} /></div>;
 }
 
 export function Botanical({ className = "" }: { className?: string }) {

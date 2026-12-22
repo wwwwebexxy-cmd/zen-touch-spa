@@ -39,7 +39,7 @@ export default function SectionReveal({
 
     observer.observe(el);
     return () => observer.disconnect();
-  }, []);
+  }, [visible]);
 
   return (
     <Tag

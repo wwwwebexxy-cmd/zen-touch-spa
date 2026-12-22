@@ -4,7 +4,7 @@ import styles from "./WhatsAppFloat.module.css";
 export default function WhatsAppFloat() {
   return (
     <a
-      href="https://wa.me/919895975074"
+      href="https://wa.me/971506839711"
       target="_blank"
       rel="noopener noreferrer"
       className={styles.whatsappFloat}

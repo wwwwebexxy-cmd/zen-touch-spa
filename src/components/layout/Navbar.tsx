@@ -38,13 +38,13 @@ export default function Navbar() {
   return (
     <header className={`${styles.header} ${scrolled ? styles.headerScrolled : ""} ${open ? styles.headerOpen : ""}`}>
         <div className={styles.inner}>
-          <Link href="/" onClick={() => setOpen(false)} className={styles.logo} aria-label="Season7 Natural Resort Munnar home">
+          <Link href="/" onClick={() => setOpen(false)} className={styles.logo} aria-label="Zen Touch Spa home">
             <Image
-              src="/images/season7-forest-logo-transparent-v3.png"
-              alt="Season7 The Nature Resort logo"
+              src="/images/zentouch/logo.jpeg"
+              alt="Zen Touch Spa logo"
               className={styles.logoImg}
-              width={220}
-              height={90}
+              width={128}
+              height={128}
               priority
             />
           </Link>

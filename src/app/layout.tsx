@@ -5,15 +5,15 @@ import ScrollToTop from "@/components/ui/ScrollToTop";
 import Preloader from "@/components/ui/Preloader";
 import WhatsAppFloat from "@/components/ui/WhatsAppFloat";
 
-const resortName = "SEASON7 THE NATURE RESORT";
-const pageTitle = `${resortName} | Munnar, Kerala`;
+const spaName = "ZEN TOUCH SPA";
+const pageTitle = `${spaName} | Massage & Wellness in Ajman`;
 const pageDescription =
-  "Find your quiet escape at Season7 The Nature Resort in Chithirapuram, Munnar. Discover cottages with private balconies, dining, a swimming pool and spa.";
+  "Explore Thai, Arabic, deep tissue and relaxation massage, Moroccan bath and lotion massage at Zen Touch Spa in Ajman.";
 const socialImage = {
-  url: "/images/season7-munnar-hero.png",
-  width: 1672,
-  height: 941,
-  alt: "A nature retreat overlooking misty green hills in Munnar",
+  url: "/images/zentouch/gallery-deep-tissue.webp",
+  width: 1536,
+  height: 1024,
+  alt: "A guest receiving a massage at Zen Touch Spa",
 };
 
 export const metadata: Metadata = {
@@ -23,16 +23,10 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
-  keywords: [
-    "Season7 The Nature Resort",
-    "Nature resort in Munnar",
-    "Resort in Chithirapuram",
-    "Munnar Kerala resort",
-    "Nature stay in Munnar",
-  ],
-  authors: [{ name: resortName }],
-  creator: resortName,
-  publisher: resortName,
+  keywords: ["Zen Touch Spa", "Men's spa Ajman", "Massage Ajman", "Thai massage", "Moroccan bath"],
+  authors: [{ name: spaName }],
+  creator: spaName,
+  publisher: spaName,
   formatDetection: {
     email: false,
     address: false,
@@ -42,8 +36,8 @@ export const metadata: Metadata = {
     title: pageTitle,
     description: pageDescription,
     url: site.url,
-    siteName: resortName,
-    locale: "en_IN",
+    siteName: spaName,
+    locale: "en_AE",
     type: "website",
     images: [socialImage],
   },
@@ -58,8 +52,8 @@ export const metadata: Metadata = {
     follow: true,
   },
   other: {
-    "geo.region": "IN-KL",
-    "geo.placename": "Munnar",
+    "geo.region": "AE-AJ",
+    "geo.placename": "Ajman",
   },
 };
 
@@ -68,20 +62,20 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "Resort",
-    "@id": `${site.url}/#resort`,
-    name: resortName,
+    "@type": "HealthAndBeautyBusiness",
+    "@id": `${site.url}/#spa`,
+    name: spaName,
     description: pageDescription,
     url: site.url,
     image: new URL(socialImage.url, site.url).toString(),
     hasMap: site.mapsLink,
+    telephone: site.phone,
+    email: site.email,
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Eatty City Road, Chithirapuram, PO, Anachal",
-      addressLocality: "Munnar",
-      addressRegion: "Kerala",
-      postalCode: "685565",
-      addressCountry: "IN",
+      addressLocality: "Ajman",
+      addressRegion: "Ajman",
+      addressCountry: "AE",
     },
   };
 
