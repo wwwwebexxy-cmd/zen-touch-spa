@@ -150,9 +150,9 @@ export default function Experiences() {
           </div>
           <figcaption className={styles.caption}>
             <span>Take a little time for yourself</span>
-            <svg viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            {/* <svg viewBox="0 0 28 28" fill="none" aria-hidden="true">
               <path d="M14 2v24M2 14h24M5.5 5.5l17 17m-17 0 17-17" />
-            </svg>
+            </svg> */}
           </figcaption>
         </figure>
       </div>

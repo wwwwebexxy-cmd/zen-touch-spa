@@ -56,7 +56,7 @@ export default function ResortExperience() {
                   {[
                     { image: "gallery-deep-tissue.webp", label: "Deep tissue", href: "#services" },
                     { image: "gallery-thai.webp", label: "Thai massage", href: "#services" },
-                    { image: "gallery-moroccan.webp", label: "Moroccan bath", href: "#wellness" },
+                    { image: "gallery-moroccan.webp", label: "Moroccan bath", href: "#services" },
                     { image: "gallery-lotion.webp", label: "Lotion massage", href: "#services" },
                   ].map((panel, index) => (
                     <a key={panel.label} href={panel.href} className={styles.galleryPanel}>
