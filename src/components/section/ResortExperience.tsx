@@ -55,9 +55,9 @@ export default function ResortExperience() {
                 <div className={styles.galleryPanels} aria-label="Explore spa treatments">
                   {[
                     { image: "gallery-deep-tissue.webp", label: "Deep tissue", href: "#services" },
-                    { image: "gallery-thai.webp", label: "Thai massage", href: "#experiences" },
+                    { image: "gallery-thai.webp", label: "Thai massage", href: "#services" },
                     { image: "gallery-moroccan.webp", label: "Moroccan bath", href: "#wellness" },
-                    { image: "gallery-lotion.webp", label: "Lotion massage", href: "#experiences" },
+                    { image: "gallery-lotion.webp", label: "Lotion massage", href: "#services" },
                   ].map((panel, index) => (
                     <a key={panel.label} href={panel.href} className={styles.galleryPanel}>
                       <Image src={`/images/zentouch/${panel.image}`} alt="" fill priority={index < 2}

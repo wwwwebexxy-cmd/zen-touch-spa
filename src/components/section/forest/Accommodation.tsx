@@ -9,7 +9,7 @@ const comforts = [
 
 export default function Accommodation() {
   return (
-    <section id="services" className={styles.accommodation} aria-labelledby="stay-title">
+    <section id="treatment-intro" className={styles.accommodation} aria-labelledby="stay-title">
       <div id="accommodation" className={styles.wrap}>
       <div className={styles.stayHeader}><Chapter>Find your treatment</Chapter><h2 id="stay-title" className={styles.display}>Choose a calmer <em>kind of care.</em></h2></div>
         <div className={styles.stayComposition}>
@@ -18,7 +18,7 @@ export default function Accommodation() {
             <span className={styles.eyebrow}>Zen Touch Spa · Ajman</span>
             <h3>Massage &amp;<br /> <em>wellness</em></h3>
             <p>From traditional massage to a Moroccan bath, find a treatment that suits the way you want to unwind.</p>
-            <TextLink href="#cottage-details">View treatments</TextLink>
+            <TextLink href="#services">View treatments</TextLink>
           </div>
           <span className={styles.staySideNote}>Rest comes naturally here</span>
         </div>

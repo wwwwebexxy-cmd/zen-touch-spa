@@ -62,6 +62,9 @@
 }
 
 .experiences {
+  list-style: none;
+  margin: 0;
+  padding: 0;
   border-top: 1px solid #dec27538;
 }
 
@@ -71,11 +74,11 @@
 
 .summary {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 28px;
+  grid-template-columns: minmax(0, 112px) minmax(0, 1fr) 28px;
   align-items: center;
-  column-gap: 14px;
+  gap: 18px;
   min-height: 79px;
-  padding-block: 17px;
+  padding-block: 14px;
   cursor: pointer;
   list-style: none;
   transition: color 220ms ease;
@@ -89,11 +92,32 @@
   content: "";
 }
 
+.serviceThumb {
+  position: relative;
+  display: block;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border: 1px solid #dec27538;
+  background: #20180c;
+}
+
+.serviceThumb img {
+  object-fit: cover;
+}
+
 .number {
+  flex: 0 0 auto;
   color: #dec275;
   font-family: var(--font-mono);
   font-size: 0.625rem;
   letter-spacing: 0.1em;
+}
+
+.servicePoint {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 12px;
 }
 
 .summary h3 {
@@ -138,10 +162,19 @@
 
 .description {
   max-width: 42ch;
-  margin: -1px 42px 25px 0;
+  margin: -1px 42px 25px calc(112px + 18px);
+  padding-left: 1rem;
   color: #d7cdb9;
   font-size: 0.8125rem;
   line-height: 1.85;
+}
+
+.description li + li {
+  margin-top: 0.45rem;
+}
+
+.description li::marker {
+  color: #dec275;
 }
 
 .footnote {
@@ -258,13 +291,17 @@
 
 @media (max-width: 380px) {
   .summary {
-    column-gap: 8px;
-    grid-template-columns: minmax(0, 1fr) 28px;
+    grid-template-columns: minmax(0, 68px) minmax(0, 1fr) 28px;
+    gap: 8px;
   }
 
   .description {
-    margin-left: 0;
-    margin-right: 12px;
+    margin-left: calc(68px + 8px);
+    margin-right: 36px;
+  }
+
+  .servicePoint {
+    gap: 8px;
   }
 
   .eyebrow {
